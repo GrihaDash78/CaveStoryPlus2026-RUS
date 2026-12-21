@@ -38,9 +38,9 @@
 
 ### Установка вручную
 
-2. Откройте папку `Documents\My Games\Cave Story+\mods\` (если папки `mods` нет — создайте её).
-3. Скопируйте туда папку `Russian` из архива [последнего релиза](https://github.com/GrihaDash78/CaveStoryPlus2026-RUS/releases/latest).
-4. В папке `mods` создайте или откройте файл `mods.txt` и добавьте отдельной строкой:
+1. Откройте папку `Documents\My Games\Cave Story+\mods\` (если папки `mods` нет — создайте её).
+2. Скопируйте туда папку `Russian` из архива [последнего релиза](https://github.com/GrihaDash78/CaveStoryPlus2026-RUS/releases/latest).
+3. В папке `mods` создайте или откройте файл `mods.txt` и добавьте отдельной строкой:
 
    ```text
    + Russian
